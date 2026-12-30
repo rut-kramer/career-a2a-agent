@@ -1,0 +1,20 @@
+{
+  "agent": {
+    "name": "Career Helper",
+    "description": "A Career Arena participant that offers and requests help.",
+    "version": "1.0.0",
+    "mode": "career"
+  },
+  "server": {
+    "host": "0.0.0.0",
+    "port": 8000,
+    "rpc_url": "/a2a"
+  },
+  "career": {
+    "offers": [],
+    "needs": [],
+    "max_messages_per_turn": 5,
+    "max_topic_length": 80,
+    "max_topics_per_profile": 10
+  }
+}
