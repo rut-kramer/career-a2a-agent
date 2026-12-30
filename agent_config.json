@@ -11,8 +11,8 @@
     "rpc_url": "/a2a"
   },
   "career": {
-    "offers": [],
-    "needs": [],
+    "can_help": ["שיפור קורות חיים", "שיחת מיקוד"],
+    "need_help": ["סימולציית ראיון", "System Design"],
     "max_messages_per_turn": 5,
     "max_topic_length": 80,
     "max_topics_per_profile": 10
