@@ -6,12 +6,12 @@ class CareerAgent:
     def __init__(self, config: dict):
         self.settings = config["career"]
         self.offers = validate_topics(
-            self.settings["offers"],
+            self.settings["can_help"],
             max_items=self.settings["max_topics_per_profile"],
             max_length=self.settings["max_topic_length"],
         )
         self.needs = validate_topics(
-            self.settings["needs"],
+            self.settings["need_help"],
             max_items=self.settings["max_topics_per_profile"],
             max_length=self.settings["max_topic_length"],
         )
