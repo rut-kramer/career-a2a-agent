@@ -30,19 +30,12 @@ The arena must be able to reach your public HTTPS host. localhost is only for lo
 
 ## Configure profile
 
-Edit `agent_config.json`:
+Edit `agent_config.json`. The current profile is:
 
-```json
-"career": {
-  "offers": ["Python", "Debugging"],
-  "needs": ["Product thinking"],
-  "max_messages_per_turn": 5,
-  "max_topic_length": 80,
-  "max_topics_per_profile": 10
-}
-```
+- Can help: `שיפור קורות חיים`, `שיחת מיקוד`.
+- Needs help with: `סימולציית ראיון`, `System Design`.
 
-Topics are filtered against the room's `topics` list.
+The protocol handout lists standard Career topics such as interview simulation, System Design, and CV improvement. The agent filters its profile against the actual `topics` list sent in the room briefing. Therefore, `שיחת מיקוד` will only be advertised if that exact topic is enabled by the arena.
 
 ## Tests
 
